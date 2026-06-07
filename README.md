@@ -345,3 +345,4 @@ write.csv(ppi,
 cat("Pipeline completed successfully!\n")
 cat("Core genes:", length(core_genes), "\n")
 cat("Integrated genes:", length(overlap_core_all), "\n")
+[![DOI](https://zenodo.org/badge/1261725766.svg)](https://doi.org/10.5281/zenodo.20577121)
